@@ -1,0 +1,9 @@
+{
+  "name": "kursstudio",
+  "version": "0.2.0",
+  "description": "Lag kurs lokalt og send dem til Kursstudio som utkast",
+  "author": { "name": "Kin" },
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./codex-mcp.json"
+}

@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "kursstudio": {
+      "command": "node",
+      "args": ["./server.js"],
+      "cwd": ".",
+      "env_vars": [
+        "KURSSTUDIO_KEY",
+        "KURSSTUDIO_URL",
+        "DISPLAY",
+        "WAYLAND_DISPLAY",
+        "XDG_RUNTIME_DIR"
+      ],
+      "tool_timeout_sec": 900
+    }
+  }
+}
