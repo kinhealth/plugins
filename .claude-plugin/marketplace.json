@@ -1,0 +1,12 @@
+{
+  "name": "kinhealth",
+  "owner": { "name": "Kin" },
+  "description": "Plugins fra Kin for Claude Code og Codex",
+  "plugins": [
+    {
+      "name": "kursstudio",
+      "source": "./plugins/kursstudio",
+      "description": "Lag kurs lokalt og send dem til Kursstudio som utkast"
+    }
+  ]
+}
