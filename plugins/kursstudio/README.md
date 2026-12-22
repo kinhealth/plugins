@@ -46,8 +46,9 @@ en nøkkel under **Tilganger → Appkoblinger → Opprett appkobling → Kursutk
 Claude Code eller Codex**. Sett den i miljøvariabelen `KURSSTUDIO_KEY`. Codex kan
 lese den fra `~/.codex/.env`.
 
-For en annen installasjon enn `https://kurs.kinhelse.no` setter du adressen i
-plugininnstillingene i Claude Code eller `KURSSTUDIO_URL` i Codex.
+For en annen installasjon enn `https://kurs.kinhelse.no` legger du til
+`--config url=https://adressen` når du installerer i Claude Code. Du kan også
+endre adressen i plugininnstillingene. I Codex setter du `KURSSTUDIO_URL`.
 
 ## Slik virker det
 
